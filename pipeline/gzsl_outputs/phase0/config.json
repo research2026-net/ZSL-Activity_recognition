@@ -1,0 +1,31 @@
+{
+  "seed": 42,
+  "classes": [
+    "drinking",
+    "eating",
+    "stress_ball_activity",
+    "writing_reading"
+  ],
+  "categories": [
+    "Body_Position",
+    "Object",
+    "Hand_Interaction",
+    "Movement_Pattern",
+    "Environment",
+    "Temporal_Pattern"
+  ],
+  "phrases_per_category": 4,
+  "n_trials": 4,
+  "seen_count": 3,
+  "unseen_count": 1,
+  "video_test_frac": 0.2,
+  "val_frac": 0.15,
+  "n_frames": 32,
+  "video_min_duration": 5.0,
+  "visual_dim": 512,
+  "semantic_dim": 384,
+  "nscn_out_dim": 512,
+  "d_model": 256,
+  "num_heads": 8,
+  "sentence_model_name": "sentence-transformers/all-MiniLM-L6-v2"
+}

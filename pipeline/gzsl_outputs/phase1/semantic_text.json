@@ -1,0 +1,154 @@
+{
+  "drinking": {
+    "Body_Position": [
+      "single arm raised toward face level",
+      "elbow bent outward away from torso",
+      "head tilts slightly back while swallowing",
+      "trunk stable with minimal shoulder motion"
+    ],
+    "Object": [
+      "cup or glass held firmly in hand",
+      "bottle with opening directed toward mouth",
+      "cylindrical drink vessel gripped by fingers",
+      "transparent or opaque liquid container visible"
+    ],
+    "Hand_Interaction": [
+      "hand wraps around vessel and lifts upward",
+      "container tilted to pour liquid into mouth",
+      "arm fully raises then fully returns down",
+      "grip releases after sip and rests"
+    ],
+    "Movement_Pattern": [
+      "slow smooth upward arc ending at mouth",
+      "brief pause at lips then arm descends",
+      "no repetitive hand opening or finger flexion",
+      "single deliberate motion per drinking event"
+    ],
+    "Environment": [
+      "drink vessel visible near person in wheelchair",
+      "no food or utensils present during activity",
+      "hands free between sips resting on lap",
+      "cup raised well above chest height to face"
+    ],
+    "Temporal_Pattern": [
+      "slow infrequent arm raises one every several seconds",
+      "long rest period between individual sipping events",
+      "clip shows only few discrete arm lift cycles",
+      "much slower cadence than eating bite frequency"
+    ]
+  },
+  "eating": {
+    "Body_Position": [
+      "trunk leaning forward toward food on surface",
+      "both arms alternating upward toward face",
+      "head bends downward toward plate or bowl",
+      "mouth visibly opening and closing between bites"
+    ],
+    "Object": [
+      "food item held in hand or on utensil",
+      "fork spoon or chopsticks gripped in fingers",
+      "plate or bowl of food visible on surface",
+      "solid or semi-solid food being consumed"
+    ],
+    "Hand_Interaction": [
+      "scooping or picking food with utensil or fingers",
+      "arm raises food briefly to open mouth",
+      "shorter arm travel distance than drinking motion",
+      "hand returns to plate immediately after each bite"
+    ],
+    "Movement_Pattern": [
+      "frequent short arm cycles between plate and mouth",
+      "rapid repetitive reach-return motion every few seconds",
+      "alternating hand or utensil use between bites",
+      "continuous rhythmic scooping and lifting pattern"
+    ],
+    "Environment": [
+      "food visibly present on plate or surface ahead",
+      "meal setting with eating utensils in use",
+      "table surface or lap tray holding food plate",
+      "food packaging or container visible near person"
+    ],
+    "Temporal_Pattern": [
+      "rapid frequent bite cycles every two to five seconds",
+      "sustained near-continuous eating activity throughout clip",
+      "much faster arm repetition rate than drinking",
+      "brief chewing pauses between rapid arm lift cycles"
+    ]
+  },
+  "stress_ball_activity": {
+    "Body_Position": [
+      "both arms remain close to body in lap",
+      "elbows bent with hands positioned at waist level",
+      "shoulders completely stationary throughout entire activity",
+      "no arm extended upward toward face at any point"
+    ],
+    "Object": [
+      "small round rubber ball held in palm",
+      "squeezable foam or gel ball gripped by fingers",
+      "ball remains in hand never approaching the face",
+      "object stays at lap level throughout entire clip"
+    ],
+    "Hand_Interaction": [
+      "all fingers repeatedly flexing inward squeezing ball",
+      "ball visibly deforms under grip then springs back",
+      "pure finger flexion with wrist and arm stationary",
+      "squeeze-release cycle with no object displacement"
+    ],
+    "Movement_Pattern": [
+      "hands completely stationary only fingers moving",
+      "zero upward arm motion or extension toward face",
+      "rapid oscillating squeeze-release of fingers only",
+      "wrist and elbow remain fixed during entire activity"
+    ],
+    "Environment": [
+      "hands remain in lap area throughout entire clip",
+      "no table food drink vessel or writing material visible",
+      "ball or rounded object held between fingers in lap",
+      "wheelchair armrests visible with hands resting on them"
+    ],
+    "Temporal_Pattern": [
+      "very rapid squeeze cycles multiple times per second",
+      "highly repetitive oscillating rhythm without stopping",
+      "sustained consistent squeezing frequency entire duration",
+      "far faster repetition than eating or drinking cadence"
+    ]
+  },
+  "writing_reading": {
+    "Body_Position": [
+      "arm directed strictly downward toward surface never upward",
+      "trunk bent sharply forward with head aimed at surface below",
+      "gaze locked entirely downward toward document on flat surface",
+      "shoulders curved inward hunched over flat work surface"
+    ],
+    "Object": [
+      "pen or pencil maintained in precise fingertip pinch grip",
+      "paper or notebook lying flat on horizontal surface below",
+      "writing implement always in sustained contact with flat page",
+      "printed book or open document visible beneath hands"
+    ],
+    "Hand_Interaction": [
+      "fingertips pinch pen and drag it laterally along paper",
+      "pen tip leaves visible traces across paper surface below",
+      "flat hand sweeps page sideways to turn it",
+      "hand maintains continuous downward surface contact at all times"
+    ],
+    "Movement_Pattern": [
+      "tiny lateral wrist strokes confined to flat surface below lap",
+      "arm displacement entirely within surface level never lifting high",
+      "no upward arm trajectory occurs at any moment in entire clip",
+      "arm travels only horizontally across surface never rising to face"
+    ],
+    "Environment": [
+      "notebook paper or open book clearly visible on flat surface below",
+      "writing desk or lap board directly supporting both hands below",
+      "pen or pencil resting against paper document flat on surface",
+      "reading or writing material occupies entire foreground below person"
+    ],
+    "Temporal_Pattern": [
+      "slow deliberate fine motor strokes continuing steadily throughout clip",
+      "nearly static long reading pauses with infrequent rare page turns",
+      "arm motion far slower and finer than eating or drinking arm raises",
+      "sustained downward gaze fixed on surface for entire video duration"
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# raw videos are not distributed
+*.mp4
+*.avi
+pipeline/drinking/
+pipeline/eating/
+pipeline/stress_ball_activity/
+pipeline/writing_reading/

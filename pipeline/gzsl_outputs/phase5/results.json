@@ -1,0 +1,77 @@
+{
+  "per_trial": [
+    {
+      "trial_id": 0,
+      "unseen": "drinking",
+      "S": 0.6470588235294118,
+      "U": 1.0,
+      "HM": 0.7857142809438777,
+      "single_gamma": 3.25,
+      "iso_gamma": 0.9943446516990662,
+      "joint_gamma": 3.25,
+      "per_class_gamma": {
+        "eating": 3.9000000000000004,
+        "stress_ball_activity": 3.2,
+        "writing_reading": 2.25
+      },
+      "alpha_nscn": 0.2,
+      "nodes_type": "clip_phrase"
+    },
+    {
+      "trial_id": 1,
+      "unseen": "eating",
+      "S": 0.7575757575757576,
+      "U": 0.7777777777777778,
+      "HM": 0.7675438546499884,
+      "single_gamma": 1.0,
+      "iso_gamma": 1.2984710931777954,
+      "joint_gamma": 2.35,
+      "per_class_gamma": {
+        "drinking": 1.0,
+        "stress_ball_activity": 0.0,
+        "writing_reading": 2.5500000000000003
+      },
+      "alpha_nscn": 0.9,
+      "nodes_type": "nscn"
+    },
+    {
+      "trial_id": 2,
+      "unseen": "stress_ball_activity",
+      "S": 0.6666666666666666,
+      "U": 0.9166666666666666,
+      "HM": 0.7719298196860572,
+      "single_gamma": 0.9943446516990662,
+      "iso_gamma": 0.9943446516990662,
+      "joint_gamma": 0.65,
+      "per_class_gamma": {
+        "drinking": 1.4500000000000002,
+        "eating": 0.65,
+        "writing_reading": 0.65
+      },
+      "alpha_nscn": 0.9,
+      "nodes_type": "clip_phrase"
+    },
+    {
+      "trial_id": 3,
+      "unseen": "writing_reading",
+      "S": 0.896551724137931,
+      "U": 0.7692307692307693,
+      "HM": 0.8280254727362166,
+      "single_gamma": 0.8500000000000001,
+      "iso_gamma": 1.5935122966766357,
+      "joint_gamma": 0.8500000000000001,
+      "per_class_gamma": {
+        "drinking": 0.7000000000000001,
+        "eating": 0.8500000000000001,
+        "stress_ball_activity": 0.8500000000000001
+      },
+      "alpha_nscn": 0.6,
+      "nodes_type": "nscn"
+    }
+  ],
+  "mean": {
+    "S": 0.7419632429774418,
+    "U": 0.8659188034188035,
+    "HM": 0.788303357004035
+  }
+}
